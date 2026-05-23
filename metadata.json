@@ -1,0 +1,6 @@
+{
+  "name": "Tunas Bunga Taman",
+  "description": "Jasa Pembuatan Taman, Kolam, Hardscape, dan Desain Landscape Profesional",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
